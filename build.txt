@@ -1,0 +1,5 @@
+[  2%] Built target minizip
+[  3%] Built target curl_hostcheck
+[  4%] Built target hdr_histogram
+[  5%] Built target http-parser
+[100%] Built target cassandra
